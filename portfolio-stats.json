@@ -1,0 +1,8 @@
+{
+  "name": "PPES-Pharmaceutical-Packaging-Management",
+  "tests": 49,
+  "result": "49 / 49",
+  "passed": 49,
+  "skipped": 0,
+  "counted_from": "JUnit reports of the latest green CI run on the default branch"
+}
